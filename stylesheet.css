@@ -137,8 +137,8 @@ span.highlight {
 .publications-header {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 14px;
+  justify-content: flex-start;
+  gap: 12px;
   flex-wrap: wrap;
 }
 
@@ -176,13 +176,6 @@ span.highlight {
 .publication-controls button:focus-visible {
   outline: 2px solid #1772d0;
   outline-offset: 2px;
-}
-
-@media (max-width: 540px) {
-  .publications-header {
-    align-items: flex-start;
-    flex-direction: column;
-  }
 }
 
 @media (pointer: coarse) {
