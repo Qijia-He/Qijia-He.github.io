@@ -8,7 +8,7 @@
     <meta name="author" content="Qijia He">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=20261015-5">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=20261216-publications">
     
   </head>
 
@@ -42,7 +42,13 @@
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
               <tr>
               <td style="padding:20px;width:100%;vertical-align:middle">
-                <h2>Selected Research</h2>
+                <div class="publications-header">
+                  <h2>Publications</h2>
+                  <div class="publication-controls" role="group" aria-label="Publication view" hidden>
+                    <button type="button" data-publication-view="selected" aria-pressed="true" aria-controls="publication-list">Selected</button>
+                    <button type="button" data-publication-view="all" aria-pressed="false" aria-controls="publication-list">All</button>
+                  </div>
+                </div>
 				  <!-- 
                 <p>
                   I have broad research interests spanning causal inference, machine learning, and multimodal large language models. My work includes projects on individualized optimal decision-making, variable importance for heterogeneous treatment effects, mediation analysis, and generalizability for causal inference, as well as recent contributions to LLM applications, such as multimodal figure-to-code generation and clustering with LLM-guided constraints during my internship.
@@ -54,11 +60,11 @@
           </tbody></table>
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <tr>
-              <td style="padding:0px 20px 20px 20px;width:100%;vertical-align:middle">
+              <td id="publication-list" style="padding:0px 20px 20px 20px;width:100%;vertical-align:middle">
 
                 <h4 class="pubcat">LLM / VLM</h4>
 
-                <table class="pub" width="100%"><tr>
+                <table class="pub" data-selected="true" width="100%"><tr>
                   <td class="pubimg"><img src="images/action_decision_models_figure1.png" alt="Action Decision Models and their applications" width="100%" style="border-radius:4px;"></td>
                   <td class="pubtext">
                   <a href="https://arxiv.org/abs/2612.11711"><strong>Action Decision Models for Computer Use</strong></a><br>
@@ -69,7 +75,7 @@
                   [<a href="https://github.com/RAIVNLab/action-decision-models">Code</a>]
                 </td></tr></table>
 
-                <table class="pub" width="100%"><tr>
+                <table class="pub" data-selected="true" width="100%"><tr>
                   <td class="pubimg"><img src="images/dtdd_pipeline.png" width="100%" style="border-radius:4px;"></td>
                   <td class="pubtext">
                   <a href="https://arxiv.org/pdf/2610.19302"><strong>DTDD: Divergence-Triggered Dynamic Distillation for Reliable On-Policy Supervision</strong></a><br>
@@ -81,7 +87,7 @@
                   <!-- <p class="tldr"><b class="tldr-label">TL;DR:</b>&nbsp;DTDD stabilizes on-policy distillation by detecting segment-level student&ndash;teacher divergence and switching to teacher recovery. It cuts peak gradient norm from 12.0 to 1.4, learns 2.5&times; faster, and raises ALFWorld success from 76.5% to 81.3%.</p> -->
                 </td></tr></table>
 
-                <table class="pub" width="100%"><tr>
+                <table class="pub" data-selected="true" width="100%"><tr>
                   <td class="pubimg"><img src="images/deloop_figure1.png" width="100%" style="border-radius:4px;"></td>
                   <td class="pubtext">
                   <a href="https://arxiv.org/abs/2610.19376"><strong>DeLoop: Repeated Actions as Self-Supervision for Long-Horizon Agents</strong></a><br>
@@ -110,7 +116,7 @@
                   <!-- <p class="tldr"><b class="tldr-label">TL;DR:</b>&nbsp;Multi-harness coding RL gains come from the evaluation harness, not cross-harness reward grouping. On identical Qwen3-8B trajectories, harness choice shifts SWE-bench Verified solve rate by 4.3&times;, while grouping has no effect on an unseen harness.</p> -->
                 </td></tr></table>
 
-                <table class="pub" width="100%"><tr>
+                <table class="pub" data-selected="true" width="100%"><tr>
                   <td class="pubimg"><img src="images/teaser.png" width="100%" style="border-radius:4px;"></td>
                   <td class="pubtext">
                   <a href="https://arxiv.org/abs/2603.24575"><strong>VFIG: Vectorizing Complex Figures in SVG with Vision-Language Models</strong></a><br>
@@ -122,7 +128,7 @@
                   <!-- <p class="tldr"><b class="tldr-label">TL;DR:</b>&nbsp;VFIG introduces a 66K figure&ndash;SVG dataset, a new benchmark, and VLMs trained with SFT+RL that reach state-of-the-art open-source performance and parity with GPT-5.2.</p> -->
                 </td></tr></table>
 
-                <table class="pub" width="100%"><tr>
+                <table class="pub" data-selected="true" width="100%"><tr>
                   <td class="pubimg"><img src="images/coderescue_fig1.png" width="100%" style="border-radius:4px;"></td>
                   <td class="pubtext">
                   <a href="https://openreview.net/pdf?id=y8w7HIaLtu"><strong>ARCHER: Adaptive Recovery Routing with Conformal-risk Calibration for Coding Agents</strong></a><br>
@@ -178,7 +184,7 @@
                   <!-- <p class="tldr"><b class="tldr-label">TL;DR:</b>&nbsp;Placebo samples can detect and correct unmeasured confounding in observational studies. The framework provides regression, weighting, and doubly robust estimators, validated in simulations and a tax-credit study.</p> -->
                 </td></tr></table>
 
-                <table class="pub" width="100%"><tr>
+                <table class="pub" data-selected="true" width="100%"><tr>
                   <td class="pubimg"><img src="images/ITT.jpg" width="100%" style="border-radius:4px;"></td>
                   <td class="pubtext">
                   <a href="https://www.tandfonline.com/doi/full/10.1080/01621459.2024.2360643#abstract"><strong>Generalizing the Intention-to-Treat Effect of an Active Control from Historical Placebo-Controlled Trials</strong></a><br>
@@ -203,7 +209,32 @@
               </td>
             </tr>
           </tbody></table>
+          <script>
+            (() => {
+              const controls = document.querySelector('.publication-controls');
+              const list = document.getElementById('publication-list');
+              const buttons = controls.querySelectorAll('button');
+              const publications = list.querySelectorAll('.pub');
+              const categories = list.querySelectorAll('.pubcat');
 
+              function setView(view) {
+                const showAll = view === 'all';
+                publications.forEach(publication => {
+                  publication.hidden = !showAll && publication.dataset.selected !== 'true';
+                });
+                categories.forEach(category => { category.hidden = !showAll; });
+                buttons.forEach(button => {
+                  button.setAttribute('aria-pressed', String(button.dataset.publicationView === view));
+                });
+              }
+
+              buttons.forEach(button => {
+                button.addEventListener('click', () => setView(button.dataset.publicationView));
+              });
+              setView('selected');
+              controls.hidden = false;
+            })();
+          </script>
 
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <tr>
